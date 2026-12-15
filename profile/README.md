@@ -24,7 +24,13 @@ Our projects may include open-source software, private development, and research
 
 ## Projects
 
-Explore our repositories to discover current development, shared components, and research initiatives.
+Explore our public repositories to discover our product overview, shared infrastructure, and research initiatives:
+
+- **[`trading-ecosystem`](https://github.com/Systemslab-tech/trading-ecosystem)** — Product showcase, architecture overview, implementation status, and verifiable documentation for our trading systems.
+- **[`trading-bots-core`](https://github.com/Systemslab-tech/trading-bots-core)** — Reusable shared infrastructure and safety primitives (`trading-ecosystem-shared`).
+- **[`trading-bots-research`](https://github.com/Systemslab-tech/trading-bots-research)** — Curated technical studies, experiments, and reproducible research.
+
+Proprietary trading implementations, operational configurations, and sensitive infrastructure are maintained in private repositories.
 
 ## Get Involved
 
